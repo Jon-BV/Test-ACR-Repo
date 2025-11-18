@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@octokit/rest": "^22.0.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "name": "test-acr-repo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jon-BV/Test-ACR-Repo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Jon-BV/Test-ACR-Repo/issues"
+  },
+  "homepage": "https://github.com/Jon-BV/Test-ACR-Repo#readme"
+}
